@@ -48,9 +48,10 @@ const KEYLAYOUT:KeyLayout = KeyLayout {
     encoder_left: KeyType::Media(MediaKey::VolumeDecrement),
     encoder_right: KeyType::Media(MediaKey::VolumeIncrement),
     encoder_button: KeyType::Media(MediaKey::Mute),
-    key1: KeyType::Keycode(KeyboardUsage::KeyboardOo),
-    key2: KeyType::Keycode(KeyboardUsage::KeyboardSs),
-    key3: KeyType::Keycode(KeyboardUsage::KeyboardFf),
+    // Awkwardly the key combinations change for Dvorak :-/
+    key1: KeyType::Keycode(KeyboardUsage::KeyboardKk), // k -> t
+    key2: KeyType::Keycode(KeyboardUsage::KeyboardDd), // d -> e
+    key3: KeyType::Keycode(KeyboardUsage::KeyboardHh), // h -> d
 };
 
 #[embassy_executor::task]
