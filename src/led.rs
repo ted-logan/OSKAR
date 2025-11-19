@@ -56,13 +56,17 @@ fn wheel(mut wheel_pos: u8) -> RGB8 {
 }
 
 fn red() -> RGB8 {
-    return (10, 0, 0).into();
+    //return (10, 0, 0).into();
+    return (5, 0, 0).into();
 }
 
 fn green() -> RGB8 {
-    return (0, 10, 0).into();
+    //return (0, 10, 0).into();
+    return (0, 5, 0).into();
 }
 
 fn purple() -> RGB8 {
-    return (14, 4, 13).into();
+    //return (14, 4, 13).into();
+    // Let's just cut this by four? See what happens?
+    return (3, 1, 2).into();
 }
