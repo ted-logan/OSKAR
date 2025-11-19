@@ -48,10 +48,13 @@ const KEYLAYOUT:KeyLayout = KeyLayout {
     encoder_left: KeyType::Media(MediaKey::VolumeDecrement),
     encoder_right: KeyType::Media(MediaKey::VolumeIncrement),
     encoder_button: KeyType::Media(MediaKey::Mute),
-    // Awkwardly the key combinations change for Dvorak :-/
-    key1: KeyType::Keycode(KeyboardUsage::KeyboardKk), // k -> t
-    key2: KeyType::Keycode(KeyboardUsage::KeyboardDd), // d -> e
-    key3: KeyType::Keycode(KeyboardUsage::KeyboardHh), // h -> d
+    // Docs suggest doing this and setting up hotkeys in my OS, which is
+    // probably easier than making it encode Google Meet commands:
+    // - mute microphone: cmd+d
+    // - mute video: cmd+e
+    key1: KeyType::Keycode(KeyboardUsage::KeyboardF10),
+    key2: KeyType::Keycode(KeyboardUsage::KeyboardF11),
+    key3: KeyType::Keycode(KeyboardUsage::KeyboardF12),
 };
 
 #[embassy_executor::task]
